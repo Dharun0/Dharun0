@@ -254,7 +254,7 @@ open_to:
 
 <div align="center">
 
-*"Code is the closest thing we have to magic â€” write it with intention."*
+*"Code is the closest thing we have to magic   write it with intention."*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer"/>
 
